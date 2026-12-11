@@ -43,6 +43,7 @@ function Login() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="org@example.com"
+              autoComplete="email"
               required
             />
           </div>
@@ -54,6 +55,7 @@ function Login() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Enter password"
+              autoComplete="current-password"
               required
             />
           </div>

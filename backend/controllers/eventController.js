@@ -117,6 +117,7 @@ const createEvent = async (req, res) => {
 
     res.status(201).json({ event });
   } catch (error) {
+    console.error('Create event error:', error.message);
     res.status(500).json({ message: 'Failed to create event.' });
   }
 };

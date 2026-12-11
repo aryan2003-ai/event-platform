@@ -99,7 +99,7 @@ const eventSchema = new mongoose.Schema(
       {
         id: String,
         label: String,
-        type: String,
+        type: { type: String, default: 'text' },
         required: Boolean,
         options: [String],
       },

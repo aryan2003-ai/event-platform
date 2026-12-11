@@ -60,6 +60,7 @@ function Register() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Tech Club"
+              autoComplete="organization"
               required
             />
           </div>
@@ -71,6 +72,7 @@ function Register() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="contact@org.com"
+              autoComplete="email"
               required
             />
           </div>
@@ -82,6 +84,7 @@ function Register() {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="10-digit phone number"
+              autoComplete="tel"
               required
             />
           </div>
@@ -94,6 +97,7 @@ function Register() {
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Min 6 characters"
               minLength={6}
+              autoComplete="new-password"
               required
             />
           </div>
